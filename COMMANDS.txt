@@ -1,0 +1,11 @@
+npm init -y
+npm install lodash dayjs chalk
+npm install -D nodemon
+npm list --depth=0
+npm outdated
+npm update lodash
+npm uninstall dayjs
+npm run dev
+npx cowsay "Hello MERN"
+npm install
+
